@@ -1,5 +1,5 @@
 context:
-  version: "3.8"
+  version: "3.8b"
 
 package:
   name: tmux
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/tmux/tmux/archive/${{ version }}.tar.gz
-  sha256: f873f9379c9cf30d3d66b642a955118c4fbb0019d046d13e6012340811e5dcb7
+  sha256: 5a9ca193a76bb48cbd37266b2d3d6b34046cd87b577a7125a4a20bb325d6aebc
 
 build:
   number: 0
